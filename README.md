@@ -6,6 +6,8 @@
 
 <h2 align="center"><a href="https://quietcourier.com">quietcourier.com</a></h2>
 
+<p align="center"><a href="https://github.com/YatoVoid/quiet-courier/actions/workflows/tests.yml"><img src="https://github.com/YatoVoid/quiet-courier/actions/workflows/tests.yml/badge.svg" alt="Tests"></a></p>
+
 <p align="center">A daily newspaper for your Kindle or Kobo, every morning at 5 a.m. 14 days free, no card needed. <a href="https://quietcourier.com/sample">See a full sample edition.</a></p>
 
 <p align="center"><a href="https://quietcourier.com"><img src="docs/showcase/front-pages.png" alt="Front pages of the Kansas City, Chicago and Denver editions for October 1, 2026"></a></p>
